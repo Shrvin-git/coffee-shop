@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./public/styles/final.css" />
+    <link rel="stylesheet" href="./public/styles/app.css" />
     <link rel="stylesheet" href="./public/styles/swiper-bundle.min.css" />
     <script type="text/javascript">
       if (localStorage.theme === "dark" || (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
@@ -546,7 +546,7 @@
       </symbol>
 
       <!-- Logo Icon -->
-      <symbol id="logo" width="41" height="40" viewBox="0 0 41 40" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="logo"  viewBox="0 0 41 40" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
         <path
           d="M16.0569 0.00102901C15.8613 0.0126934 15.8027 0.0176935 15.674 0.0343571C15.4845 0.0585203 15.2824 0.0993471 15.1012 0.150173C15.022 0.172669 14.8408 0.233077 14.842 0.236826C14.8429 0.238493 14.8867 0.269738 14.94 0.305983C15.7966 0.89131 16.5075 1.62953 17.0643 2.51065C17.5801 3.32635 17.984 4.26329 18.353 5.50019C18.5023 6.00053 18.6191 6.43713 18.8655 7.41823C19.1456 8.53264 19.2612 8.96383 19.4277 9.51374C19.4834 9.69663 19.6007 10.0578 19.6548 10.2116C19.7635 10.5215 19.9078 10.8923 20.0128 11.1302L20.023 11.1531L20.0275 11.1364C20.03 11.1272 20.0439 11.0718 20.0587 11.0131C20.2415 10.2732 20.2645 9.49458 20.13 8.56389C20.0693 8.14145 19.9984 7.78817 19.8004 6.91414C19.6778 6.37339 19.6511 6.25216 19.5991 5.99345C19.4437 5.22565 19.376 4.60574 19.3863 4.04999C19.3879 3.96042 19.3904 3.87252 19.3916 3.85461L19.3945 3.82128L20.2961 6.97288C20.7918 8.70595 21.1981 10.1249 21.1989 10.1257C21.2002 10.127 25.9764 7.36574 25.9826 7.36032C25.9863 7.35657 25.8243 7.02621 25.7558 6.89748C24.6566 4.83487 22.6098 2.71936 20.4207 1.38332C19.294 0.695506 18.1833 0.249741 17.1681 0.0781002C16.9676 0.0439386 16.7859 0.0226927 16.5633 0.00644493C16.503 0.00227833 16.109 -0.00188732 16.0569 0.00102901Z"
         ></path>
@@ -1067,7 +1067,7 @@
         <!-- Scroll Indicator End -->
       </section>
 
-      <section class="products mt-49.5">
+      <section class="products mt-8  md:mt-49.5">
         <div class="container">
           <div class="flex items-end justify-between">
             <div class="text-zinc-700 dark:text-white">
@@ -2076,9 +2076,9 @@
 
           <!-- Section Blog Body -->
           <div
-            class="mt-12 grid gap-3.5 md:gap-5 grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 child:rounded-2xl child:bg-white child:md:p-5 child:shadow-normal child:dark:bg-zinc-700"
+            class="mt-12 grid gap-3.5 child:gap-x-2.5 md:gap-5 grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 child:rounded-2xl child:bg-white child:shadow-normal child:dark:bg-zinc-700"
           >
-            <div class="p-2.5 group flex sm:block">
+            <div class="p-2.5 group flex sm:block ">
               <div class="relative shrink-0 rounded-2xl rounded-bl-4xl overflow-hidden w-32.5 h-32.5 sm:w-auto sm:h-auto sm:mb-4">
                 <img src="./public/images/blogs/blog-1.png" alt="blog 1" class="h-full object-cover sm:h-auto" />
                 <div
@@ -2349,13 +2349,15 @@
         <div class="flex flex-wrap justify-between">
           <!-- div 1 -->
           <div>
-            <div class="flex gap-x-3.5 flex-row-reverse mb-6 md:mb-4.5">
-              <svg class="h-13.5 w-34.5">
-                <use href="#logo-type"></use>
-              </svg>
+            <div class="flex justify-center md:justify-start gap-x-3.5 flex-row mb-6 md:mb-4.5">
+             
 
               <svg class="h-13.5 w-14.25">
                 <use href="#logo"></use>
+              </svg>
+
+               <svg class="h-13.5 w-34.5">
+                <use href="#logo-type"></use>
               </svg>
             </div>
             <p class="text-lg md:text-xl/[48px] xl:max-w-151.5">
@@ -2422,12 +2424,15 @@
                     info@Coffee.com
                   </a>
 
-                  <div class="flex items-center md:gap-x-3 gap-x-2">
-                    <svg class="w-5 h-5 md:w-6 md:h-6"><use href="#phone"></use></svg>
+                 <div class="flex items-center gap-x-2 md:gap-x-3">
+  <svg class="w-5 h-5 md:w-6 md:h-6">
+    <use href="#phone"></use>
+  </svg>
 
-                    <span class="text-left">0902 123 6628</span>
-                    <span class="text-left">021 - 6789012</span>
-                  </div>
+  <span dir="ltr" class="text-left">0902 123 6628</span>
+  <span dir="ltr" class="text-left">021 - 6789012</span>
+</div>
+
                 </div>
               </div>
 

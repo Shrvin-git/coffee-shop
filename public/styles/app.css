@@ -774,6 +774,9 @@
   .flex-col {
     flex-direction: column;
   }
+  .flex-row {
+    flex-direction: row;
+  }
   .flex-row-reverse {
     flex-direction: row-reverse;
   }
@@ -1448,6 +1451,9 @@
     .md\:mt-20 {
       margin-top: calc(var(--spacing) * 20);
     }
+    .md\:mt-49\.5 {
+      margin-top: calc(var(--spacing) * 49.5);
+    }
     .md\:mb-1\.5 {
       margin-bottom: calc(var(--spacing) * 1.5);
     }
@@ -1582,6 +1588,12 @@
     }
     .md\:items-start {
       align-items: flex-start;
+    }
+    .md\:justify-end {
+      justify-content: flex-end;
+    }
+    .md\:justify-start {
+      justify-content: flex-start;
     }
     .md\:gap-2\.5 {
       gap: calc(var(--spacing) * 2.5);
@@ -1863,8 +1875,14 @@
   .child\:items-center > * {
     align-items: center;
   }
+  .child\:gap-x-1\.5 > * {
+    column-gap: calc(var(--spacing) * 1.5);
+  }
   .child\:gap-x-2 > * {
     column-gap: calc(var(--spacing) * 2);
+  }
+  .child\:gap-x-2\.5 > * {
+    column-gap: calc(var(--spacing) * 2.5);
   }
   .child\:rounded-2xl > * {
     border-radius: var(--radius-2xl);
