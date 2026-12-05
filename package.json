@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "swiper": "^14.5.0",
+    "tailwindcss": "^4.3.5"
+  },
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./public/styles/app.css --watch"
+  }
+}
