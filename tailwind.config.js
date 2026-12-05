@@ -41,8 +41,8 @@ export default {
         },
       },
       backgroundImage: {
-        "home-mobile": "url('/public/images/headerBgMobile.webp')",
-        "home-desktop": "url('/public/images/headerBgDesktop.webp')",
+        "home-mobile": "url('./public/images/headerBgMobile.webp')",
+        "home-desktop": "url('./public/images/headerBgDesktop.webp')",
       },
     },
     screens: {
