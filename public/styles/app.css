@@ -1062,7 +1062,7 @@
   .bg-home-mobile {
     background-image: url("../images/headerBgMobile.webp");
     background-repeat: no-repeat;
-    background-image: url('./public/images/headerBgMobile.webp');
+    background-image: url('../images/headerBgMobile.webp');
   }
   .from-emerald-500 {
     --tw-gradient-from: var(--color-emerald-500);
@@ -1618,7 +1618,7 @@
       border-width: 2px;
     }
     .md\:bg-home-desktop {
-      background-image: url('./public/images/headerBgDesktop.webp');
+      background-image: url('../images/headerBgDesktop.webp');
     }
     .md\:px-0 {
       padding-inline: 0px;
